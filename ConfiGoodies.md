@@ -1,4 +1,5 @@
 
+
 # 📚 ConfiGoodies
 ConfiGoodies are POJOs with fields that are going to be filled with the data coming from external configuration files.
 
@@ -55,3 +56,6 @@ If a default value is not provided, the fixer will use those values for correspo
 | float | `0.0F` |
 | double | `0.0D` |
 | long | `0L` |
+| List<?> | `new LinkedList()` |
+| Map<String, ?> | `new HashMap()` |
+| any other type | `null` |
