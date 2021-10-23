@@ -59,3 +59,61 @@ If a default value is not provided, the fixer will use those values for correspo
 | List<?> | `new LinkedList()` |
 | Map<String, ?> | `new HashMap()` |
 | any other type | `null` |
+
+## 📖 Virtual Fields
+Virtual Fields (very similar to [Virtual Columns](https://en.wikipedia.org/wiki/Virtual_column)) are fields that are computed by using other fields. ConfiGoodies allow you to Virtualize fields after initialization of it is done via `@GoodieVirtualizer` method annotation. Here's how to do:
+```java
+public static Credentials extends JsonConfiGoodie {
+	
+	@Goodie
+	String firstName, lastName;
+	
+	String fullName; // Note that, these fields do not require @Goodie annotation
+	String initials;
+
+	@GoodieVirtualizer
+	public void virtualizeFields() {
+		fullName = firstName + lastName;
+		initials = String.format("%s.%s.", 
+			firstName.charAt(0), lastName.charAt(0));
+	}
+	
+}
+```
+
+## 📖 FAQ: ConfiGoodies
+
+### ❔ Are ConfiGoodies allowed to have Constructors?
+They are allowed to have constructors. However, they MUST expose a [nullary constructor](https://en.wikipedia.org/wiki/Nullary_constructor) too.
+```java
+public static UserConfig extends JsonConfiGoodie {
+	
+	@Goodie
+	String username, password;
+	
+	// Nullary Constructor
+	public UserConfig() {}
+	
+	public UserConfig(String username, String password) {
+		this.username = username;
+		this.password = password;
+	} 
+	
+}
+```
+
+### ❔ Are ConfiGoodies allowed to have Methods?
+Yes, they can have methods and fields totally independently from the Goodie fields!
+```java
+public static ItemsConfig extends JsonConfiGoodie {
+	
+	@Goodie
+	List<String> itemNames;
+
+	public String getRandomItem() {
+		Random random = new Random();
+		return itemNames.get(random.nextInt(itemNames.size()));
+	}
+	
+}
+```
