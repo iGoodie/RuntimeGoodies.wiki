@@ -117,3 +117,6 @@ public static ItemsConfig extends JsonConfiGoodie {
 	
 }
 ```
+
+### ❔ Why is it named ConfiGoodies and not GoodieConfigs?
+In honor of the deprecated repository [iGoodie/ConfiGoodies](https://github.com/iGoodie/ConfiGoodies). It was the draft version of RuntimeGoodies. F ConfiGoodies
