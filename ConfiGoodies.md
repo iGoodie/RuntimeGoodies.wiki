@@ -25,7 +25,7 @@ MyConfig config = new MyConfig().read(file);
 ```
 
 ## 📖 Default Values
-When a value in the config data is missing or its type mismatches, the fixer fills that field with a default value. If the default value is provided, it will always use the provided one.
+When a value in the config data is missing or its type mismatches, the fixer fills that field with a default value. If the default value is provided, it will always use the provided one to fix.
 ```java
 public static CatConfig extends JsonConfiGoodie {
 	
