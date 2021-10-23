@@ -42,7 +42,7 @@ System.out.println(goodieObject);
 // {name="John Doe", attributes={profession="Warrior", STR=10i, AGI=10i}, age=Null, friends=["John", "Patrick", "Sue"]}
 ```
 
-2. GoodiePrimitives can be parsed from other file formats via GoodieFormat implementations. (There's a built-in GoodieFormat for parsing from Google's GSON)
+2. GoodiePrimitives can be parsed from other file formats via GoodieFormat implementations. (There's a built-in GoodieFormat for parsing from Google's GSON) ([see Goodie Formats Page](wiki/Goodie-Formats))
 ```java
 GsonGoodieFormat gsonGoodieFormat = new GsonGoodieFormat();
 
