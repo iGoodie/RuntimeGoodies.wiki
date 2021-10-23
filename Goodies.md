@@ -56,3 +56,4 @@ GoodieObject goodieObject = gsonGoodieFormat.readGoodieFromString("{\"name\": \"
 
 System.out.println(goodieObject);
 // {name="John Doe"}
+```
