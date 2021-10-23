@@ -15,7 +15,7 @@ Goodies are runtime-only entities to hold data. They have a JSON-like structure.
 - JSON equivalent: `[]`, `[1, 2, 3]`, `[1, "Foo", true, [1, 2, 3]]`
 
 ### 📘 GoodieObject
-- GoodieObject objects maps String keys to GoodieElements.
+- GoodieObject objects map String keys to GoodieElements.
 - Implements `Map<String, GoodieElement>`, therefore all the `Map` methods are available.
 - JSON equivalent: `{}`, `{"name": "John", age: 5, friends:["Sue"]}`
 
