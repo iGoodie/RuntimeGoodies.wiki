@@ -19,7 +19,7 @@ Goodies are runtime-only entities to hold data. They have a JSON-like structure.
 - Implements `Map<String, GoodieElement>`, therefore all the `Map` methods are available.
 - JSON equivalent: `{}`, `{"name": "John", age: 5, friends:["Sue"]}`
 
-# 📚 Goodie Examples
+# 📚 Examples
 1. GoodieElements can be manually initialized and popularized.
 ```java
 GoodieObject goodieObject = new GoodieObject();
