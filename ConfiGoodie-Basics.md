@@ -6,7 +6,7 @@ ConfiGoodies are POJOs with fields that are going to be filled with the data com
 ## 📖 @Goodie Annotation
 `@Goodie` Annotation tells the reader to validate, fix and fill the field with the loaded config. Bounds a field in the config file with the field it annotates. It is possible to declare a custom name via `key = ""` argument.
 ```java
-public static MyConfig extends JsonConfiGoodie {
+public static class MyConfig extends JsonConfiGoodie {
 	
 	@Goodie
 	String name; // <-- this will be filled with "$.name" path from the config
@@ -27,7 +27,7 @@ MyConfig config = new MyConfig().read(file);
 ## 📖 Default Values
 When a value in the config data is missing or its type mismatches, the fixer fills that field with a default value. If the default value is provided, it will always use the provided one to fix.
 ```java
-public static CatConfig extends JsonConfiGoodie {
+public static class CatConfig extends JsonConfiGoodie {
 	
 	@Goodie
 	String name = "Tom"; // <-- This is how you provide a default value.
