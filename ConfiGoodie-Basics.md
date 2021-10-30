@@ -63,7 +63,7 @@ If a default value is not provided, the fixer will use those values for correspo
 ## 📖 Virtual Fields
 Virtual Fields (very similar to [Virtual Columns](https://en.wikipedia.org/wiki/Virtual_column)) are fields that are computed by using other fields. ConfiGoodies allow you to Virtualize fields after initialization of it is done via `@GoodieVirtualizer` method annotation. Here's how to do:
 ```java
-public static Credentials extends JsonConfiGoodie {
+public static class Credentials extends JsonConfiGoodie {
 	
 	@Goodie
 	String firstName, lastName;
@@ -86,7 +86,7 @@ public static Credentials extends JsonConfiGoodie {
 ### ❔ Are ConfiGoodies allowed to have Constructors?
 They are allowed to have constructors. However, they MUST expose a [nullary constructor](https://en.wikipedia.org/wiki/Nullary_constructor) too.
 ```java
-public static UserConfig extends JsonConfiGoodie {
+public static class UserConfig extends JsonConfiGoodie {
 	
 	@Goodie
 	String username, password;
@@ -105,7 +105,7 @@ public static UserConfig extends JsonConfiGoodie {
 ### ❔ Are ConfiGoodies allowed to have Methods?
 Yes, they can have methods and fields totally independently from the Goodie fields!
 ```java
-public static ItemsConfig extends JsonConfiGoodie {
+public static class ItemsConfig extends JsonConfiGoodie {
 	
 	@Goodie
 	List<String> itemNames;
